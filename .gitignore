@@ -1,0 +1,16 @@
+# Snapshot baixado antes da recuperação dos fontes
+/salao-da-guilda/
+/item-roller.zip
+
+# Roletas
+/item-roller/backend/data/
+.venv*/
+__pycache__/
+*.py[cod]
+*.sqlite3*
+node_modules/
+dist/
+.env*
+.dev.vars*
+.playwright-cli/
+.DS_Store

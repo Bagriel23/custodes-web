@@ -1,0 +1,32 @@
+.mp-content { overflow-wrap:anywhere; }
+.mp-ribbon,.mp-ribbon span,.mp-tags,.mp-personal,.mp-award,.mp-note footer,.mp-roster li { display:flex;align-items:center; }
+.mp-ribbon { flex-wrap:wrap;gap:7px;margin-bottom:15px; }
+.mp-ribbon span { min-height:25px;padding:2px 8px;gap:6px;border:1px solid #786d54;color:var(--gd-gold);font-weight:600;font-size:.82rem; }
+.mp-ribbon svg { width:14px;height:14px; }
+.mp-note { margin:0 0 16px;padding:18px 20px 14px;border-inline-start:3px solid #b89b66;background:#eeddb5 var(--paper) center/480px;color:#342d23; }
+.mp-note p { white-space:pre-line;line-height:1.55; }
+.mp-note footer { gap:7px;flex-wrap:wrap;border:0;background:none;color:#634528;font-size:.87rem;font-weight:600;margin-top:11px; }
+.mp-note cite { font:inherit; }
+.mp-facts svg { width:17px;height:17px;grid-row:span 2;align-self:start;margin-top:2px;color:var(--gd-gold); }
+.mp-tags { gap:6px;flex-wrap:wrap;margin:-6px 0 17px;font-size:.83rem;color:var(--gd-muted); }
+.mp-tag { padding:1px 8px;border:1px solid var(--gd-rule);color:var(--gd-copy); }
+.mp-stage { border-top:1px solid var(--gd-rule);padding-top:16px; }
+.mp-stage h3 { margin:0 0 10px; }
+.mp-stage>p:not(.gd-notice,.gd-error), .mp-apply>p { margin:0 0 12px;color:var(--gd-copy); }
+.mp-personal { gap:7px;margin:6px 0 12px;color:#c6e2d3; }
+.mp-apply .gd-button { justify-self:start;margin-top:13px; }
+.mp-roster { list-style:none;margin:0;padding:0; }
+.mp-roster li { justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--gd-rule); }
+.mp-roster small { color:var(--gd-muted); }
+.mp-stage .mp-award { gap:8px;margin:14px 0 0;color:var(--gd-gold); }
+.mp-stage .mp-report { margin:14px 0 0;white-space:pre-line; }
+.mp-board-stage { display:flex;align-items:center;gap:6px;margin:8px 0 0;font-size:.82rem;font-weight:650;color:#604a29; }
+.mp-board-stage svg { width:14px;height:14px; }
+.mission-section .board-head,.mission-section .filters { flex-wrap:wrap; }
+.mission-section .mp-status-filter select { min-width:0;width:173px; }
+@media(max-width:450px){
+  .mp-note { padding:13px; }
+  .gd-facts.mp-facts { grid-template-columns:1fr 1fr;gap:12px 8px; padding:12px; }
+  .mp-facts>div { grid-template-columns:14px minmax(0,1fr);column-gap:5px; }
+  .mp-facts svg { width:14px;height:14px; }
+}

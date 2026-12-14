@@ -1,0 +1,49 @@
+.master-access {
+  max-width: 880px;
+  margin-block: 12px;
+  color: var(--cream);
+  overflow-wrap: anywhere;
+}
+.master-access h2, .master-access h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+.master-access h2 { font-size: clamp(2.25rem, 4vw, 3.6rem); margin-bottom: 18px; }
+.master-access h3 { font-size: clamp(1.55rem, 2.8vw, 2rem); margin-bottom: 8px; }
+.master-access h2 svg, .master-access h3 svg { color: var(--gold); width: 23px; height: 23px; }
+.master-access p { max-width: 61ch; line-height: 1.55; color: #d1d8dd; }
+.ma-block {
+  background: linear-gradient(115deg, #192d40, #142337);
+  border: 1px solid #8d775050;
+  border-inline-start: 3px solid #9d8355;
+  padding: clamp(16px, 2.6vw, 27px);
+  margin: 13px 0;
+}
+.ma-block > .action, .ma-block > .ma-actions, .ma-block > .ma-subtle { margin-top: 13px; }
+.ma-request { display: grid; gap: 6px; margin-top: 17px; max-width: 410px; }
+.ma-request label { font-weight: 650; }
+.ma-request small { color: var(--sub); font-size: .86rem; line-height: 1.45; }
+.ma-request input { width: 100%; min-height: 42px; padding: 7px 10px; color: var(--cream); border: 1px solid #968662; background: #0f1e2d; font: inherit; }
+.ma-request button { justify-self: start; margin-top: 7px; }
+.ma-actions, .ma-admin-top, .ma-list li { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; }
+.ma-actions .action, .ma-list .action { padding: 7px 14px; min-height: 38px; font-size: .9rem; }
+.ma-list { margin: 5px 0 0; padding: 0; list-style: none; }
+.ma-list li, .ma-admin-top { justify-content: space-between; }
+.ma-list li { border-top: 1px solid #a3946d46; padding: 10px 0; }
+.ma-list li:last-child { padding-bottom: 0; }
+.ma-subtle, .ma-errors button { display: inline-flex; align-items: center; gap: 6px; padding: 6px 1px; background: transparent; border: 0; color: #e6cc96; text-decoration: underline; text-underline-offset: 3px; font: 600 .93rem var(--sans); }
+.master-access button:disabled { opacity: .55; cursor: default; }
+.ma-account strong { color: #eddbb7; margin-inline-start: 5px; }
+.ma-invitation .ma-account { margin-bottom: 6px; }
+.ma-confirm { width: 100%; }
+.ma-confirm .ma-actions { margin-top: 6px; }
+.ma-errors, .master-access .ma-notice { margin: 12px 0; padding: 10px 13px; border-inline-start: 2px solid #c3a568; color: #f2dfb3; background: #40351e72; }
+.ma-errors { border-color: #e6a099; background: #4d2a3085; color: #f9c3b9; }
+.ma-errors button { margin-left: 7px; }
+
+.ma-member { display: grid; gap: 3px; }
+.master-access .ma-code { color: var(--sub); font-size: .86rem; }
+.ma-code code { color: #eed9aa; letter-spacing: .04em; }
+.ma-block > .ma-code { margin-top: 5px; }

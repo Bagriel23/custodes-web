@@ -1,0 +1,462 @@
+{
+  "AAG": {
+    "name": "Astral Adventurer's Guide",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "ABH": {
+    "name": "Astarion's Book of Hungers",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "AI": {
+    "name": "Acquisitions Incorporated",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "AU": {
+    "name": "Arcana Unleashed",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "AUD": {
+    "name": "Arcana Unleashed: Deadfall",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "AZfyT": {
+    "name": "A Zib for your Thoughts",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "AitFR-AVT": {
+    "name": "Adventures in the Forgotten Realms: A Verdant Tomb",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "AitFR-THP": {
+    "name": "Adventures in the Forgotten Realms: The Hidden Page",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "BAM": {
+    "name": "Boo's Astral Menagerie",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "BGDIA": {
+    "name": "Baldur's Gate: Descent Into Avernus",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "BGG": {
+    "name": "Bigby Presents: Glory of the Giants",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "BMT": {
+    "name": "The Book of Many Things",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "CM": {
+    "name": "Candlekeep Mysteries",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "CRCotN": {
+    "name": "Critical Role: Call of the Netherdeep",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "CoA": {
+    "name": "Chains of Asmodeus",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "CoS": {
+    "name": "Curse of Strahd",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "CrookedMoon24": {
+    "name": "The Crooked Moon (2024)",
+    "publisher": "Avantris Entertainment",
+    "kind": "partnered"
+  },
+  "DC": {
+    "name": "Divine Contention",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "DMG": {
+    "name": "Dungeon Master's Guide (2014)",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "DSotDQ": {
+    "name": "Dragonlance: Shadow of the Dragon Queen",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "DitLCoT": {
+    "name": "Descent into the Lost Caverns of Tsojcanth",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "EET": {
+    "name": "Elemental Evil: Trinkets",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "EFA": {
+    "name": "Eberron: Forge of the Artificer",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "EGW": {
+    "name": "Explorer's Guide to Wildemount",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "ERLW": {
+    "name": "Eberron: Rising from the Last War",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "FRAiF": {
+    "name": "Forgotten Realms: Adventures in Faerûn",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "FRHoF": {
+    "name": "Forgotten Realms: Heroes of Faerûn",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "FTD": {
+    "name": "Fizban's Treasury of Dragons",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "GGR": {
+    "name": "Guildmasters' Guide to Ravnica",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "GoS": {
+    "name": "Ghosts of Saltmarsh",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "GrimHollowCG24": {
+    "name": "Grim Hollow: Campaign Guide (2024)",
+    "publisher": "Ghostfire Gaming",
+    "kind": "partnered"
+  },
+  "GrimHollowMG24": {
+    "name": "Grim Hollow: Monster Grimoire (2024)",
+    "publisher": "Ghostfire Gaming",
+    "kind": "partnered"
+  },
+  "GrimHollowPG24": {
+    "name": "Grim Hollow: Player’s Guide (2024)",
+    "publisher": "Ghostfire Gaming",
+    "kind": "partnered"
+  },
+  "GrimHollowWB": {
+    "name": "Grim Hollow: Winter’s Breath",
+    "publisher": "Ghostfire Gaming",
+    "kind": "partnered"
+  },
+  "HAT-LMI": {
+    "name": "Honor Among Thieves: Legendary Magic Items",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "HftT": {
+    "name": "Hunt for the Thessalhydra",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "HotB": {
+    "name": "Heroes of the Borderlands",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "HotDQ": {
+    "name": "Hoard of the Dragon Queen",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "ICC": {
+    "name": "World of Warcraft: Icecrown Citadel",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "IDRotF": {
+    "name": "Icewind Dale: Rime of the Frostmaiden",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "IMR": {
+    "name": "Infernal Machine Rebuild",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "IllriggerRevised": {
+    "name": "The Illrigger Revised",
+    "publisher": "MCDM Productions",
+    "kind": "partnered"
+  },
+  "JttRC": {
+    "name": "Journeys through the Radiant Citadel",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "KftGV": {
+    "name": "Keys from the Golden Vault",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "LFL": {
+    "name": "Lorwyn: First Light",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "LLK": {
+    "name": "Lost Laboratory of Kwalish",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "LMoP": {
+    "name": "Lost Mine of Phandelver",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "LoX": {
+    "name": "Light of Xaryxis",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "MCV2DC": {
+    "name": "Monstrous Compendium Volume 2: Dragonlance Creatures",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "MM": {
+    "name": "Monster Manual (2014)",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "MOT": {
+    "name": "Mythic Odysseys of Theros",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "MTF": {
+    "name": "Mordenkainen's Tome of Foes",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "NF": {
+    "name": "Netheril's Fall",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "NRH-AT": {
+    "name": "NERDS Restoring Harmony: Adventure Together",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "NRH-TLT": {
+    "name": "NERDS Restoring Harmony: The Lost Tomb",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "OGA": {
+    "name": "One Grung Above",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "OotA": {
+    "name": "Out of the Abyss",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "PHB": {
+    "name": "Player's Handbook (2014)",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "PSK": {
+    "name": "Plane Shift: Kaladesh",
+    "publisher": "Wizards of the Coast",
+    "kind": "other"
+  },
+  "PSX": {
+    "name": "Plane Shift: Ixalan",
+    "publisher": "Wizards of the Coast",
+    "kind": "other"
+  },
+  "PaBTSO": {
+    "name": "Phandelver and Below: The Shattered Obelisk",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "PotA": {
+    "name": "Princes of the Apocalypse",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "Pugilist2024": {
+    "name": "The Pugilist Class (2024)",
+    "publisher": "Benjamin Huffman",
+    "kind": "partnered"
+  },
+  "QftIS": {
+    "name": "Quests from the Infinite Staircase",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "RHW": {
+    "name": "Ravenloft: The Horrors Within",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "RMBRE": {
+    "name": "The Lost Dungeon of Rickedness: Big Rick Energy",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "RoT": {
+    "name": "The Rise of Tiamat",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "RoTOS": {
+    "name": "The Rise of Tiamat Online Supplement",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "SCAG": {
+    "name": "Sword Coast Adventurer's Guide",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "SCC": {
+    "name": "Strixhaven: A Curriculum of Chaos",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "SDW": {
+    "name": "Sleeping Dragon's Wake",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "SKT": {
+    "name": "Storm King's Thunder",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "SatO": {
+    "name": "Sigil and the Outlands",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "TCE": {
+    "name": "Tasha's Cauldron of Everything",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "TTP": {
+    "name": "The Tortle Package",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "TalDoreiCampaignSettingReborn": {
+    "name": "Tal'Dorei Campaign Setting Reborn",
+    "publisher": "Darrington Press",
+    "kind": "partnered"
+  },
+  "TftYP": {
+    "name": "Tales from the Yawning Portal",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "ToA": {
+    "name": "Tomb of Annihilation",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "UtHftLH": {
+    "name": "Uni and the Hunt for the Lost Horn",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "VEoR": {
+    "name": "Vecna: Eve of Ruin",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "VGM": {
+    "name": "Volo's Guide to Monsters",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "VRGR": {
+    "name": "Van Richten's Guide to Ravenloft",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "WBtW": {
+    "name": "The Wild Beyond the Witchlight",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "WDH": {
+    "name": "Waterdeep: Dragon Heist",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "WDMM": {
+    "name": "Waterdeep: Dungeon of the Mad Mage",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "WoW": {
+    "name": "D&D: World of Warcraft",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "WttHC": {
+    "name": "Stranger Things: Welcome to the Hellfire Club",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "XDMG": {
+    "name": "Dungeon Master's Guide (2024)",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "XGE": {
+    "name": "Xanathar's Guide to Everything",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "XMM": {
+    "name": "Monster Manual (2025)",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "XMtS": {
+    "name": "X Marks the Spot",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  },
+  "XPHB": {
+    "name": "Player's Handbook (2024)",
+    "publisher": "Wizards of the Coast",
+    "kind": "official"
+  }
+}

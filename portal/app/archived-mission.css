@@ -1,0 +1,26 @@
+.archive-ledger {
+  color: #332b23;
+  background: linear-gradient(120deg, #f3e3bd94, #e5d3ab78), var(--paper) center / 470px, #e8d7b1;
+  padding: clamp(15px, 2.3vw, 25px);
+  border: 1px solid #937746;
+  margin-top: 20px;
+}
+.archive-ledger-heading {
+  display: flex; align-items: baseline; justify-content: space-between;
+  flex-wrap: wrap; gap: 5px 12px; padding-bottom: 11px;
+  border-bottom: 3px double #957e56;
+}
+.archive-ledger-heading h3 {
+  display: flex; align-items: center; gap: 8px; margin: 0;
+  color: #332b23; font: 650 clamp(1.5rem, 2.8vw, 2rem)/1.1 var(--serif);
+}
+.archive-ledger-heading svg { width: 18px; height: 18px; color: #745625; }
+.archive-ledger-heading time, .archive-ledger caption, .archive-ledger p { color: #554a39; font-size: .86rem; }
+.archive-ledger table { margin: 12px 0 10px; width: 100%; border-collapse: collapse; font: 500 .96rem/1.5 var(--sans); }
+.archive-ledger caption { text-align: left; padding-bottom: 7px; }
+.archive-ledger th, .archive-ledger td { text-align: left; padding: 4px 0; }
+.archive-ledger tbody th { font-weight: 500; }
+.archive-ledger tr > :last-child { text-align: right; font-variant-numeric: tabular-nums; }
+.archive-ledger thead, .archive-ledger tfoot { border-block: 1px solid #9e87618a; }
+.archive-ledger tfoot { font-weight: 700; }
+.archive-ledger p { margin: 0; line-height: 1.5; }
